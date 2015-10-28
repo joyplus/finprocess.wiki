@@ -27,7 +27,7 @@ finprocess API
 
 
 #### 2.查询分类下的所有标签,(:t 就是lov的code)
-`request : http://localhost:7070/v1/lov/list/:t`
+`request : http://localhost:7070/v1/lov/list/:t`  
 `example url : http://localhost:7070/v1/lov/list/1`
 
 `response:`
