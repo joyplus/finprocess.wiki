@@ -1,14 +1,14 @@
 #### 1.查询所有分类，当前有三个分类（投资金额，投资周期，预期收益）
-request : http://localhost:7070/v1/lov/types
-
-response:
-[
-  {
-    "Id": 1,
-    "Code": 1,
-    "Name": "投资金额",
-    "Type": 0
-  },
+request : http://localhost:7070/v1/lov/types  
+  
+response:  
+[  
+  {  
+    "Id": 1,  
+    "Code": 1,  
+    "Name": "投资金额",  
+    "Type": 0  
+  },  
   {
     "Id": 2,
     "Code": 2,
@@ -24,7 +24,7 @@ response:
 ]
 
 
-### 2.查询分类下的所有标签,(:t 就是lov的code)
+#### 2.查询分类下的所有标签,(:t 就是lov的code)
 request : http://localhost:7070/v1/lov/list/:t
 example url : http://localhost:7070/v1/lov/list/1
 
@@ -62,12 +62,12 @@ response:
   }
 ]
 
-### 3.查询所有投资产品，当前每个平台rate最高的产品，结果会有多个
-request url : 
-http://localhost:7070/v1/invest/list
-
-response:
-[
+#### 3.查询所有投资产品，当前每个平台rate最高的产品，结果会有多个  
+request url :   
+http://localhost:7070/v1/invest/list  
+  
+response:  
+[  
   {
     "Id": 1868,
     "Name": "PPmoney - 短期精选理财",
