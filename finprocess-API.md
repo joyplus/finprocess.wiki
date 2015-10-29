@@ -3,7 +3,6 @@ finprocess API
 #### 1.查询所有分类，当前有三个分类（投资金额，投资周期，预期收益）
 `request : http://localhost:7070/v1/lov/types`
 
-<code>
 response:  
 [  
   {  
@@ -25,7 +24,6 @@ response:
     "Type": 0  
   }  
 ]  
-</code>
 
 
 #### 2.查询分类下的所有标签,(:t 就是lov的code)
