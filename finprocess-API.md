@@ -1,5 +1,13 @@
 finprocess API
 
+# Maven dependency
+    <dependency>
+         <groupId>com.alibaba</groupId>
+         <artifactId>fastjson</artifactId>
+         <version>1.1.41</version>
+    </dependency>
+
+
 #### 1.查询所有分类，当前有三个分类（投资金额，投资周期，预期收益）
 `request : http://localhost:7070/v1/lov/types`
 
